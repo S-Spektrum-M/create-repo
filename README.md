@@ -1,5 +1,7 @@
 # create-repo
 
+<!--This is an example comment-->
+
 A C++ utility for creating bare Git repositories on remote servers via SSH.
 
 ## Description
